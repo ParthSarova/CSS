@@ -1,0 +1,30 @@
+         input[type="text"] {
+            border: 2px solid blue;
+        }
+        input[type="email"] {
+            border: 2px solid green;
+        }
+        input[type="password"] {
+            border: 2px solid red;
+        }
+        input[type="tel"] {
+            border: 2px solid purple;
+        }           
+
+
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+            margin: auto;
+        }
+        label, input, select, button {
+            margin: 10px 0;
+            padding: 8px;
+            font-size: 16px;
+        }
+        button {
+            background-color: lightgray;
+            border: none;
+            cursor: pointer;
+        }
